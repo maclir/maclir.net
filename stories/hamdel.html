@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hamdel — maclir</title>
+<meta name="description" content="How Hamdel came to be: my fiancée wants to learn Farsi, and the apps we tried taught the written kind. So I built one for Christmas.">
+<meta name="theme-color" content="#faf9f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0d10" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../assets/logos/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body style="--accent:#9fb2ff;--accent-light:#1e2a5a">
+<div class="page">
+
+  <header class="masthead">
+    <a class="home" href="/">MACLIR</a>
+    <nav><a href="/about.html">About</a></nav>
+  </header>
+
+  <article class="story">
+
+    <div class="story-head">
+      <img class="mark" src="../assets/logos/hamdel.png" alt="Hamdel logo" width="64" height="64">
+      <div>
+        <h1>Hamdel</h1>
+        <a class="domain" href="https://hamdel.eu">hamdel.eu ↗</a>
+      </div>
+    </div>
+
+    <p class="dek">My family lives in another country, and when we are together we mostly speak English. My fiancée would like to change that.</p>
+
+    <p class="lede">She likes languages, and she wants to learn Farsi to communicate better with my family. She also wants to understand me when I speak Farsi with our daughter, who is on the way. And depending on where we are, it could be a secret language between us.</p>
+
+    <p>We do not speak much Farsi around her, so she cannot just pick it up from hearing it. She needed something to practise with, and finding an app was harder than it should be. Duolingo, Babbel and Busuu do not teach Farsi at all. I went looking for the reason and could not find one from Duolingo, only other people's guesses. There are apps that do teach it, but the ones we tried were not very good, and they taught written Farsi, which is not how people talk. So I built her one for Christmas.</p>
+
+    <p>The difference is not small. Written down, <em>how are you?</em> is <em>hâl-e shomâ chetor ast?</em> To someone close, you say <em>chetori?</em> Bread is <em>nân</em> on paper and <em>nun</em> when you ask for it. Words get shorter, some disappear completely, and it still works. The apps rarely explained any of that, or the idioms.</p>
+
+    <h2>What it does</h2>
+
+    <p>Hamdel teaches the spoken version, in short daily sessions. The phrases come from nine everyday situations: meeting the family, tea and sweets, a phone call, the long goodbye. Each session brings back what is due for review, adds three new phrases, and ends with a short dialogue where she picks her own replies.</p>
+
+    <p>Tap any word in an answer and it shows what the word literally means and what it is doing there, including the parts that speech leaves out. The formal version is one tap away. Short notes cover the rest: the two kinds of <em>you</em>, when to accept the tea you have already refused twice, and why someone who loves you says <em>ghorbunet beram</em>, may I be sacrificed for you.</p>
+
+    <p>The voices are generated. A second model listens to every recording and sends back the ones that are cut off, noisy or wrong.</p>
+
+    <p>Practising is meant to lead to a real conversation, so she can also pick a phrase and plan who to say it to. When she has said it, it counts as a review.</p>
+
+    <h2>The name</h2>
+
+    <p><em>Hamdel</em> (همدل) is Farsi for being of one heart. It comes from a line by Rumi: <em>hamdeli az hamzabâni behtar ast</em>, being of one heart is better than speaking the same language.</p>
+
+    <div class="actions">
+      <a class="btn btn-primary" href="https://hamdel.eu">Open hamdel.eu ↗</a>
+    </div>
+
+    <dl class="facts">
+      <dt>Status</dt><dd>Live at <a href="https://hamdel.eu">hamdel.eu</a>, sign in with a passkey</dd>
+      <dt>Built with</dt><dd>Go, Firestore, Cloud Run, Gemini TTS, passkeys — installable as a PWA</dd>
+      <dt>Name</dt><dd>Farsi <em>hamdel</em>, of one heart</dd>
+    </dl>
+
+  </article>
+
+  <footer class="foot">
+    <span><a href="mailto:maclir@gmail.com">Alireza Pazirandeh</a></span>
+    <span><a href="https://github.com/maclir">GitHub</a> · <a href="https://www.linkedin.com/in/maclir/">LinkedIn</a></span>
+  </footer>
+
+</div>
+</body>
+</html>
